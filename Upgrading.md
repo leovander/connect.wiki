@@ -25,7 +25,7 @@ Changes to some custom configuration files may need to be manually copied over a
 1. **Java JVM parameters:** Restore the changes in your backed up `*.vmoptions` files to the corresponding `*.vmoptions` files in $NGC_HOME.
 1. **Logger settings:** Set any properties you changed in your backed up `$NGC_HOME/conf/log4j.properties` manually.
 1. **CLI configuration:** Restore the changes in your backed up `$NGC_HOME/conf/mirth-cli-config.properties` file.
-1. **Start/Restart the server
+1. **Start/Restart the server**
 1. **Custom extensions:** Install new versions of any custom extensions
 
 *$NGC_HOME refers to the NextGen Connect installation directory.*

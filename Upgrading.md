@@ -15,6 +15,8 @@ Changes to some custom configuration files may need to be manually copied over a
 
 **NOTE:** Custom extensions may not work after the upgrade and you may see errors in the log. You will need to install an updated extension that is compatible with the new version of NextGen Connect.
 
+*$NGC_HOME refers to the NextGen Connect installation directory.*
+
 ## Upgrading
 
 1. Make sure that you have exited and stopped the NextGen Connect Administrator, Server Manager, and Server/Service before proceeding.
@@ -27,8 +29,6 @@ Changes to some custom configuration files may need to be manually copied over a
 1. **CLI configuration:** Restore the changes in your backed up `$NGC_HOME/conf/mirth-cli-config.properties` file.
 1. **Start/Restart the server**
 1. **Custom extensions:** Install new versions of any custom extensions
-
-*$NGC_HOME refers to the NextGen Connect installation directory.*
 
 ## Version specific upgrade instructions
 

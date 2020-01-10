@@ -1,7 +1,5 @@
-Download Mirth Connect and the official User Guide at: [https://www.mirth.com](https://www.mirth.com)
+Download NextGen Connect and the official User Guide at: [nextgen.com/products-and-services/integration-engine](https://www.nextgen.com/products-and-services/integration-engine)
 
-View the release notes, upgrade guide, FAQs, and examples on our public wiki at: [https://www.mirthcorp.com/community/wiki/display/mirth/Home](https://www.mirthcorp.com/community/wiki/display/mirth/Home)
+We have an active community with a Slack group at [mirthconnect.slack.com](https://mirthconnect.slack.com/) ([register here](https://mirthconnect.herokuapp.com)) as well as [Community Forums](http://www.mirthcorp.com/community/forums/) ([register here](http://www.mirthcorp.com/community/forums/register.php)).
 
-Join the Mirth Community Forums at: [https://www.mirthcorp.com/community/registration](https://www.mirthcorp.com/community/registration)
-
-Our public Slack group is located at: [https://mirthconnect.slack.com/](https://mirthconnect.slack.com/). You can join up here: [https://mirthconnect.herokuapp.com](https://mirthconnect.herokuapp.com)
+View [release notes](/nextgenhealthcare/connect/wiki/Release-Notes) and [upgrade guides](/nextgenhealthcare/connect/wiki/Upgrading) in this wiki.

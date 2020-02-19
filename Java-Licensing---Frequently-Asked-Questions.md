@@ -1,0 +1,25 @@
+In 2019, Oracle significantly changed licensing for official Oracle Java releases. You must now purchase a license in order to receive updates to the commercial version of Oracle Java. In response to this change, we officially added support for OpenJDK in NextGen Connect. OpenJDK receives free updates from Oracle for a period of 6 months following each release. While the Oracle OpenJDK distribution is recommended for use with Connect, we strive to support third-party OpenJDK distributions as well such as AdoptOpenJDK, Azul Zulu and Amazon Corretto. Third party distributions may receive extended release updates from their respective communities, but these are not guaranteed.
+
+***
+### Does NextGen provide an Oracle Java license with a commercial subscription of NextGen Connect?
+
+**No.** If you wish to use the official Oracle distribution of Java, you will need to purchase a license with Oracle separately.
+
+***
+### Do I need to purchase an Oracle Java license in order to use NextGen Connect?
+
+**No.** NextGen Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
+
+***
+### I run Connect on a Mirth Appliance, how do I use OpenJDK?
+
+Mirth Appliances with the most recent software updates allow you to choose which Java distribution to use:
+
+![](connect-appliance-settings.png)
+
+Oracle OpenJDK (`openjdk11_64`) is the recommended distribution to use with Connect and can be used without the need to purchase a license from Oracle.
+
+***
+### I run Connect on my own hardware, how do I use OpenJDK?
+
+You will need to install an OpenJDK distribution. Oracle's [OpenJDK](https://openjdk.java.net/) distribution is recommended and can be used without the need to purchase a license from Oracle.

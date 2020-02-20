@@ -3,7 +3,7 @@ In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technet
 ***
 ### Does NextGen provide an Oracle Java license with a commercial subscription of NextGen Connect?
 
-**No.** If you wish to use Oracle's commercial distribution of Java with long-term support, you will need to purchase a license with Oracle separately.
+**No.** If you wish to use Oracle's commercial distribution of Java, you will need to purchase a license with Oracle separately.
 
 ***
 ### Do I need to purchase an Oracle Java license in order to use NextGen Connect?

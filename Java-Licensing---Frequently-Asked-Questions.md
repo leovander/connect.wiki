@@ -3,12 +3,22 @@ In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technet
 ***
 ### Does NextGen provide an Oracle Java license with a commercial subscription of NextGen Connect?
 
-**No.** If you wish to use Oracle's commercial distribution of Java, you will need to purchase a license with Oracle separately.
+**No.** If you wish to use Oracle's commercial distribution of Java with long-term support, you will need to purchase a license with Oracle separately.
 
 ***
 ### Do I need to purchase an Oracle Java license in order to use NextGen Connect?
 
 **No.** NextGen Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
+
+***
+### What is OpenJDK?
+
+[OpenJDK](https://openjdk.java.net/) is the official free and open-source implementation of Java led by Oracle.
+
+***
+### What is the difference between OpenJDK and Oracle's commercial Java/JDK?
+
+Oracle's commercial distribution of Java provides long-term release updates and support from Oracle. OpenJDK releases occur every 6 months and each release only receives security and stability patches for 6 months until the next release. See Oracle's [OpenJDK FAQ](https://openjdk.java.net/faq/) for more info.
 
 ***
 ### I run Connect on a Mirth Appliance, how do I use OpenJDK?
@@ -17,9 +27,9 @@ Mirth Appliances with the most recent software updates allow you to choose which
 
 ![](connect-appliance-settings.png)
 
-Oracle OpenJDK (`openjdk11_64`) is the recommended distribution to use with Connect and can be used without the need to purchase a license from Oracle.
+Oracle OpenJDK (`openjdk11_64`) is the recommended OpenJDK distribution to use with Connect and can be used without the need to purchase a license from Oracle.
 
 ***
 ### I run Connect on my own hardware, how do I use OpenJDK?
 
-You will need to install an OpenJDK distribution. Oracle's [OpenJDK](https://openjdk.java.net/) distribution is recommended and can be used without the need to purchase a license from Oracle.
+You will need to choose and install an OpenJDK distribution. Oracle's [OpenJDK](https://openjdk.java.net/) distribution is recommended and can be used without the need to purchase a license from Oracle. Other popular OpenJDK distributions include [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). These distributions may include longer-term support than Oracle's OpenJDK distribution.

@@ -1,4 +1,4 @@
-We encourage users in the community to contribute content to this wiki. The GitHub wiki user interface will allow you to edit and create pages using Markdown format.
+We encourage users in the community to contribute content to this wiki. If you would like to add or edit Wiki content, please open an issue to request access to edit the wiki in GitHub.
 
 ## Creating a New Page
 

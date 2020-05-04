@@ -24,5 +24,5 @@
   * [3.1.0](3.1.0---Upgrade-Guide)
   * [3.0.2](3.0.2---Upgrade-Guide)
   * [3.0.0](3.0.0---Upgrade-Guide)
-* User Guide (TODO)
+* [User Guide](User-Guide)
 * Examples and Tutorials

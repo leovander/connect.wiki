@@ -132,6 +132,8 @@ If all goes well, you should see the Connect Administrator.
 
 ![Client Run Success](dev/clone-build-run-source/dev-client-run-success.png "Client Run Success")
 
+> Note, IDE builds of Connect are self-signed. This means the Connect Administrator Launcher will not be able to validate the chain of trust and, thus, will not launch the client without you taking extra measures like 1) signing your Connect Jars with a trusted certificate (recommended) or 2) if you are just testing for development, forcing the Connect Administrator Launcher to allow Jars signed with a self-signed certificate (the `-k` option).
+
 ## Contribute Your Changes
 
 After you've made your changes and you want to contribute them back to the open source project, you will need to commit and push your local branch to remote.

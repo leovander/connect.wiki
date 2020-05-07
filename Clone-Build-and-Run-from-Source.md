@@ -131,10 +131,10 @@ If all goes well, you should see the Connect Administrator.
 
 ![Client Run Success](dev/clone-build-run-source/dev-client-run-success.png "Client Run Success")
 
-## Create a Pull Request
+## Contribute Your Changes
 
-After you've made your changes and you want to contribute them back to the open source project, you will need to create a pull request to merge them back to development.
+After you've made your changes and you want to contribute them back to the open source project, you will need to commit and push your local branch to remote.
 
 ![Commit and Push Local Branch](dev/clone-build-run-source/dev-commit-and-push-local-branch.png "Commit and Push Local Branch")
 
-Lastly, create your pull request in GitHub.
+Lastly, create your pull request in GitHub to merge your branch into development.

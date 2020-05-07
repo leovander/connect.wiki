@@ -6,11 +6,11 @@ Clone the NextGen Connect GitHub repository:
 
 `git clone https://github.com/nextgenhealthcare/connect.git`
 
-![Git Clone](dev-clone-build-run/dev-clone.png "Git Clone")
+![Git Clone](ex-dev-cbrs-clone.png "Git Clone")
 
 Create a local branch from development for your changes (SourceTree application shown in images).
 
-![Create Local Branch](dev-clone-build-run/dev-create-local-branch.png "Create Local Branch")
+![Create Local Branch](ex-dev-cbrs-create-local-branch.png "Create Local Branch")
 
 ### Import the Connect projects into Eclipse
 
@@ -18,11 +18,11 @@ Download and install Eclipse.
 
 * In Eclipse, File > Import > General > Existing Project into Workspace.
 
-![Eclipse Import](dev-clone-build-run/dev-eclipse-import-project.png "Eclipse Import")
+![Eclipse Import](ex-dev-cbrs-eclipse-import-project.png "Eclipse Import")
 
 * Choose the root folder containing the git repo. This will contain subfolders for client, donkey, server, etc.
 
-![Eclipse Import](dev-clone-build-run/dev-eclipse-import-project2.png "Eclipse Import")
+![Eclipse Import](ex-dev-cbrs-eclipse-import-project2.png "Eclipse Import")
 
 Select the main projects:
 
@@ -33,7 +33,7 @@ Select the main projects:
 * Server
 * Webadmin
 
-![Eclipse Import](dev-clone-build-run/dev-eclipse-import-project3.png "Eclipse Import")
+![Eclipse Import](ex-dev-cbrs-eclipse-import-project3.png "Eclipse Import")
 
 Click "Finish"
 
@@ -45,7 +45,7 @@ Connect uses Apache Ant for its build. In the Eclipse Menu show the Ant view:
 
 * Window > Show View > Ant
 
-![Eclipse Import](dev-clone-build-run/dev-eclipse-view-ant.png "Eclipse Import")
+![Eclipse Import](ex-dev-cbrs-eclipse-view-ant.png "Eclipse Import")
 
 The build file `mirth-build.xml` will build:
 
@@ -61,13 +61,13 @@ Load the Connect build file:
 
 * Drag Server/mirth-build.xml into the Ant view.
 
-![Add ANT Build](dev-clone-build-run/dev-add-ant-build.png "Add ANT Build")
+![Add ANT Build](ex-dev-cbrs-add-ant-build.png "Add ANT Build")
 
 Ensure ANT is configured to use Java 1.8.
 
-![Configure ANT Build](dev-clone-build-run/dev-ant-jre.png "Configure ANT Build")
+![Configure ANT Build](ex-dev-cbrs-ant-jre.png "Configure ANT Build")
 
-![Configure ANT Build](dev-clone-build-run/dev-ant-jre2.png "Configure ANT Build")
+![Configure ANT Build](ex-dev-cbrs-ant-jre2.png "Configure ANT Build")
 
 Click Apply
 
@@ -81,7 +81,7 @@ The full build will take some time, so the next section will detail how to make 
 
 Once you see the glorious words "BUILD SUCCESSFUL" your build is complete.
 
-![Server Build Complete](dev-clone-build-run/dev-server-build-complete.png "Server Build Complete")
+![Server Build Complete](ex-dev-cbrs-server-build-complete.png "Server Build Complete")
 
 You may need to refresh the projects in the Package Explorer to get it to recognize the build changes and remove any errors it sees.
 
@@ -93,11 +93,11 @@ The Connect project includes run configurations so the first thing to do is load
 
 * Eclipse menu > Run > Run Configurations...
 
-![Run Configurations](dev-clone-build-run/dev-run-configurations.png "Run Configurations")
+![Run Configurations](ex-dev-cbrs-run-configurations.png "Run Configurations")
 
 Expand the Java Application section and you will see several Connect configurations:
 
-![Run Configurations Server](dev-clone-build-run/dev-run-configurations-server.png "Run Configurations Server")
+![Run Configurations Server](ex-dev-cbrs-run-configurations-server.png "Run Configurations Server")
 
 * Start with "Mirth Connect Server"
 
@@ -123,18 +123,18 @@ INFO  2020-04-29 16:27:48,480 [Main Server Thread] com.mirth.connect.server.Mirt
 
 Again, go to Run Configurations and this time select Mirth Connect Client.
 
-![Run Configurations Client](dev-clone-build-run/dev-run-configurations-client.png "Run Configurations Client")
+![Run Configurations Client](ex-dev-cbrs-run-configurations-client.png "Run Configurations Client")
 
 Configure it as necessary then click "Run".
 
 If all goes well, you should see the Connect Administrator.
 
-![Client Run Success](dev-clone-build-run/dev-client-run-success.png "Client Run Success")
+![Client Run Success](ex-dev-cbrs-client-run-success.png "Client Run Success")
 
 ## Create a Pull Request
 
 After you've made your changes and you want to contribute them back to the open source project, you will need to create a pull request to merge them back to development.
 
-![Commit and Push Local Branch](dev-clone-build-run/dev-commit-and-push-local-branch.png "Commit and Push Local Branch")
+![Commit and Push Local Branch](ex-dev-cbrs-commit-and-push-local-branch.png "Commit and Push Local Branch")
 
 Lastly, create your pull request in GitHub.

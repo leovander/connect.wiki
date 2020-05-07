@@ -1,4 +1,5 @@
-# Clone, Build, and Run from Source
+
+This document describes how to build and run NextGen Connect from its source.
 
 ## Getting and Loading the Connect Source
 

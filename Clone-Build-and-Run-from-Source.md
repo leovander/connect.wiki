@@ -59,7 +59,7 @@ The build file `mirth-build.xml` will build:
 
 Load the Connect build file:
 
-* Drag Server/mirth-build.xml into the Ant view.
+* Drag `Server/mirth-build.xml` into the Ant view.
 
 ![Add ANT Build](dev/clone-build-run-source/dev-add-ant-build.png "Add ANT Build")
 
@@ -71,7 +71,7 @@ Ensure ANT is configured to use Java 1.8.
 
 Click Apply
 
-> Note: If you need to build with another Java version (for example OpenJDK9), at the moment, you will need to edit the `build.xml` file and follow the instructions in the comments surrounded by "<!-- Uncomment the following and ... -->". There are several places in the `build.xml` file where this needs to be performed.
+> Note: If you need to build with another Java version (for example OpenJDK9), at the moment, you will need to edit the `build.xml` file and follow the instructions in the comments surrounded by "\<!-- Uncomment the following and ... -->". There are several places in the `build.xml` file where this needs to be performed.
 
 Start a build of NextGen Connect:
 
@@ -103,7 +103,7 @@ Expand the Java Application section and you will see several Connect configurati
 
 Here you can change the configuration like Java arguments and what JRE to use. Connect should just work with Java 1.8. However, if you need to use a different Java version (ex: OpenJDK9) then you will need to provide extra VM arguments. The list of arguments is located in the file `mcservice-java9+.vmoptions`:
 
-* Server > docs > mcservice-java9+.vmoptions
+* `server/docs/mcservice-java9+.vmoptions`
 
 Click "Run"
 

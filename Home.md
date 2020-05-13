@@ -4,4 +4,4 @@ We have an active community with a Slack group at [mirthconnect.slack.com](https
 
 View [release notes](/nextgenhealthcare/connect/wiki/Release-Notes) and [upgrade guides](/nextgenhealthcare/connect/wiki/Upgrading) in this wiki.
 
-If you are missing something from the previous Mirth Connect Wiki, we will be working to port over and refresh some of the older content. In the meantime, it can be viewed [here](https://web.archive.org/web/20191008052544/http://www.mirthcorp.com/community/wiki/display/mirth/Home).
+If you are looking for content from previous Mirth Connect Wiki, it is still available [here](https://www.mirthcorp.com/community/wiki/display/mirth/Home).

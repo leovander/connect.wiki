@@ -8,4 +8,4 @@ Note that at the time of writing, the latest officially released normative versi
 
 * [User Guide](FHIR-Extension-3.9.0---User-Guide)
 * [Example Channel](FHIR-Extension-3.9.0---Example-Channel)
-* [HL7 v2.x to FHIR Conversions](FHIR-Extension-3.9.0---HL7v2-to-FHIR-Conversions)
+* [HL7 v2.x to FHIR Conversions](FHIR-Extension-3.9.0---HL7-v2.x-to-FHIR-Conversions)

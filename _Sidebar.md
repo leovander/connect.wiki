@@ -32,4 +32,4 @@
   * [3.9.0](FHIR-Extension-3.9.0---Overview)
     * [User Guide](FHIR-Extension-3.9.0---User-Guide)
     * [Example Channel](FHIR-Extension-3.9.0---Example-Channel)
-    * [HL7 v2.x to FHIR Conversions](FHIR-Extension-3.9.0---HL7v2-to-FHIR-Conversions)
+    * [HL7 v2.x to FHIR Conversions](FHIR-Extension-3.9.0---HL7-v2.x-to-FHIR-Conversions)

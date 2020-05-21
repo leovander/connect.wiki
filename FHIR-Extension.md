@@ -1,1 +1,0 @@
-* [3.9.0](FHIR-Extension-3.9.0---Overview)

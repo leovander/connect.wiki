@@ -28,8 +28,3 @@
 * [Examples and Tutorials](Examples-and-Tutorials)
   * [Development](Development)
     * [Clone, Build, and Run from Source](Clone-Build-and-Run-from-Source)
-* [FHIR Extension](FHIR-Extension)
-  * [3.9.0](3.9.0-FHIR-Overview)
-    * [User Guide](3.9.0-FHIR-User-Guide)
-    * [Example Channel](3.9.0-FHIR-Example-Channel)
-    * [HL7 v2.x to FHIR Conversions](3.9.0-HL7-v2.x-to-FHIR-Conversions)

@@ -5,6 +5,7 @@
 * [Release Notes](Release-Notes)
   * [3.9.0 - What's New](3.9.0---What's-New)
   * [3.8.0 - What's New](3.8.0---What's-New)
+    * [3.8.1 - What's New](3.8.1--What's-New)
   * [3.7.0 - What's New](3.7.0---What's-New)
   * [3.6.0 - What's New](3.6.0---What's-New)
   * [3.5.0 - What's New](3.5.0---What's-New)

@@ -1,5 +1,6 @@
 * [Home](/nextgenhealthcare/connect/wiki)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
+* [Source Code Contribution](Source-Code-Contribution)
 * [Java Licensing](Java-Licensing---Frequently-Asked-Questions)
 * [How to Contribute to the Wiki](How-to-Contribute-to-the-Wiki)
 * [Release Notes](Release-Notes)

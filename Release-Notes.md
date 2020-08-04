@@ -1,5 +1,6 @@
 
 * [3.9.0](/nextgenhealthcare/connect/wiki/3.9.0---What's-New)
+  * [3.9.1](/nextgenhealthcare/connect/wiki/3.9.1---What's-New)
 * [3.8.0](/nextgenhealthcare/connect/wiki/3.8.0---What's-New)
   * [3.8.1](/nextgenhealthcare/connect/wiki/3.8.1---What's-New)
 * [3.7.0](/nextgenhealthcare/connect/wiki/3.7.0---What's-New)

@@ -45,6 +45,8 @@
   * [3.0.2](3.0.2---Upgrade-Guide)
   * [3.0.0](3.0.0---Upgrade-Guide)
 * [User Guide](User-Guide)
+* [Commercial Extensions](Commercial-Extensions)
+  * [Advanced Clustering](Advanced-Clustering)
 * [Examples and Tutorials](Examples-and-Tutorials)
   * [Development](Development)
     * [Clone, Build, and Run from Source](Clone-Build-and-Run-from-Source)

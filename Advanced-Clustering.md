@@ -8,9 +8,13 @@ The Advanced Clustering plugin is designed to ease the management of this method
 
 From the NextGen Connect dashboard, this plugin allows you to:
 * Monitor the status of each server
+![](adv-clustering-cluster-status.png)
 * Deploy/start/stop/pause channels across all servers at once
 * View message statistics totals for the entire cluster, or statistics for a particular server
+![](adv-clustering-stats.png)
 * View any errors that occurred across the cluster while deploying/starting/stopping channels
+![](adv-clustering-task-history.png)
+![](adv-clustering-task-errors.png)
 
 Behind the scenes, this plugin will:
 * **Automate the recovery of a failed node** - A healthy node in the cluster will automatically resuming processing of any queued or unfinished messages from the failed node.

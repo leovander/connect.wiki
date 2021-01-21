@@ -16,7 +16,7 @@ From the NextGen Connect dashboard, this plugin allows you to:
 ![](adv-clustering-task-history.png)
 ![](adv-clustering-task-errors.png)
 
-Behind the scenes, this plugin will:
+### Behind the scenes, this plugin will:
 * **Automate the recovery of a failed node** - A healthy node in the cluster will automatically resuming processing of any queued or unfinished messages from the failed node.
 * **Automate the addition of new node(s)** - When joining the cluster, a new node will automatically deploy and start channels to match the state they currently have on the other node(s), eliminating any manual steps needed to ensure consistency across the cluster.
 * **Automatically coordinate polling connector execution (File Reader, Database Reader, JavaScript Reader)** - Connectors that poll for messages will only execute on a single node in the cluster, preventing duplicate messages from being processed. If that node fails for any reason, a healthy node will automatically take over polling execution.

@@ -4,7 +4,7 @@ This deployment method does not require a separate plugin and can be accomplishe
 
 ## The Advanced Clustering Plugin - What It Does
 
-The Advanced Clustering plugin is designed to ease the management of this method of deployment. Without the plugin, you will need to log into each node separately to deploy/start/stop channels or monitor server error messages. Channel deployment states are maintained in-memory on each server, not in the shared database. Furthermore, whenever a node in the cluster fails, any partially processed or queued messages will need to be manually reassigned to a new node in order to resume processing. The primary goal of the plugin is to automate the addition of new nodes or the recovery of failed nodes and enable the NextGen Connect Administrator to act as a single user interface for a cluster of NextGen Connect instances.
+The Advanced Clustering plugin is designed to ease the management of this method of deployment. Without the plugin, you will need to log into each node separately to deploy/start/stop channels or monitor server error messages. Channel deployment states are maintained in-memory on each server, not in the shared database. Furthermore, whenever a node in the cluster fails, any partially processed or queued messages will need to be manually reassigned to a new node in order to resume processing. The primary goal of the plugin is to automate the addition of new nodes as well as the recovery of failed nodes and enable the Administrator UI to act as a single user interface for a cluster of NextGen Connect instances.
 
 From the NextGen Connect dashboard, this plugin allows you to:
 * Monitor the status of each server

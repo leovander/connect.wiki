@@ -28,4 +28,4 @@ From the NextGen Connect dashboard, this plugin allows you to:
 * It does not (yet) support no-downtime version upgrades using [blue-green deployment](https://en.wikipedia.org/wiki/Blue-green_deployment). If this is a requirement, please let us know at [connectsales@nextgen.com](mailto:connectsales@nextgen.com) to help get this prioritized for addition in a future version :)
 
 ## More Information
-The plugin is available in the Gold subscription level. Contact [connectsales@nextgen.com](mailto:connectsales@nextgen.com) for more information.
+The plugin is available in the Gold subscription level. Contact [ngconnect-sales@nextgen.com](mailto:ngconnect-sales@nextgen.com) for more information.

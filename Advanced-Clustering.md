@@ -1,6 +1,6 @@
 If cloud deployment, high availability, or improved message throughput is a goal, multiple NextGen Connect instances can be deployed with a single, shared database (Postgres, SQL Server, Oracle, MySQL or Amazon Aurora). This allows channel configurations and message history to persist in a separate shared location as nodes may be removed or added to the cluster.
 
-This deployment method does not require a separate plugin and can be accomplished using the open-source distribution of Connect. However with the open-source distribution alone, there are several limitations from an administrative standpoint.
+This deployment strategy does not require a separate plugin and can be accomplished using the open-source distribution of Connect. However with the open-source distribution alone, there are several limitations from an administrative standpoint.
 
 ## The Advanced Clustering Plugin - What It Does
 

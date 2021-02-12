@@ -1,14 +1,14 @@
-In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technetwork/java/javase/overview/oracle-jdk-faqs.html) for official Oracle Java releases. You must now purchase a license in order to receive updates to the commercial version of Oracle Java. In response to this change, we officially added support for OpenJDK in NextGen Connect. OpenJDK receives free updates from Oracle for a period of 6 months following each release. While the [Oracle OpenJDK distribution](https://openjdk.java.net/) is recommended for use with Connect, we strive to support third-party OpenJDK distributions as well such as [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). Third party distributions may receive extended security and stability updates from their respective communities (longer than Oracle's 6 months), but these are not guaranteed.
+In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technetwork/java/javase/overview/oracle-jdk-faqs.html) for official Oracle Java releases. You must now purchase a license in order to receive updates to the commercial version of Oracle Java. In response to this change, we officially added support for OpenJDK in Mirth Connect. OpenJDK receives free updates from Oracle for a period of 6 months following each release. While the [Oracle OpenJDK distribution](https://openjdk.java.net/) is recommended for use with Connect, we strive to support third-party OpenJDK distributions as well such as [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). Third party distributions may receive extended security and stability updates from their respective communities (longer than Oracle's 6 months), but these are not guaranteed.
 
 ***
-### Does NextGen provide an Oracle Java license with a commercial subscription of NextGen Connect?
+### Does NextGen provide an Oracle Java license with a commercial subscription of Mirth Connect?
 
 **No.** If you wish to use Oracle's commercial distribution of Java, you will need to purchase a license with Oracle separately.
 
 ***
-### Do I need to purchase an Oracle Java license in order to use NextGen Connect?
+### Do I need to purchase an Oracle Java license in order to use Mirth Connect?
 
-**No.** NextGen Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
+**No.** Mirth Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
 
 ***
 ### What is OpenJDK?
@@ -34,9 +34,9 @@ Oracle OpenJDK (`openjdk11_64`) is the recommended OpenJDK distribution to use w
 
 You will need to choose and install an OpenJDK distribution. Oracle's [OpenJDK](https://openjdk.java.net/) distribution is recommended and can be used without the need to purchase a license from Oracle. Other popular OpenJDK distributions include [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). These distributions may receive extended security and stability updates from their respective communities (longer than Oracle's 6 months), but these are not guaranteed.
 
-You may also want to consider running Connect using the official [NextGen Connect docker images](https://hub.docker.com/r/nextgenhealthcare/connect). Docker images are available with varying OpenJDK distributions including Oracle OpenJDK, Azul Zulu and AdoptOpenJDK.
+You may also want to consider running Connect using the official [Mirth Connect docker images](https://hub.docker.com/r/nextgenhealthcare/connect). Docker images are available with varying OpenJDK distributions including Oracle OpenJDK, Azul Zulu and AdoptOpenJDK.
 
 ***
-### What versions of Java can I use to run Connect?
+### What versions of Java can I use to run Mirth Connect?
 
 As of version 3.7 of Connect, Java 8 and above are supported.

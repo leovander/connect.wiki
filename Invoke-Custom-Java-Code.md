@@ -67,7 +67,7 @@ Now that you've included the JAR, send a message through the channel. You should
 
 ## Troubleshooting
 
-If you get the error: `[JavaPackage com.example.MyTest] is not a function, it is object.`, this typically means that the JAR file was not loaded properly.
+If you get the error: `[JavaPackage com.example.MyTest] is not a function, it is object`, this typically means that the JAR file was not loaded properly.
 
 * Check under Settings > Resources that the JAR file appears in the Loaded Libraries list for your directory resource (or the Default Resource). Click "Reload Resource" if necessary.
 * Check the Library Resources tab under the Set Dependencies window in the channel configuration. Ensure that the resource that contains your JAR file is enabled for the appropriate channel context.

@@ -25,10 +25,10 @@ Note that it must have the package name declared. You can implement your code in
 Now you need to convert your source code into compiled class files, which will be included in the JAR. In a command-line terminal, navigate to the top-level folder that contains your src and classes folders. Then do this:
 
 ```
-javac -d classes src/com/example/*
+javac -d classes -source 8 -target 8 src/com/example/*
 ```
 
-If you need to include other libraries in the classpath, use the -cp option. Type `javac -help` for the full set of options.
+If you need to include other libraries in the classpath, use the -cp option. Type `javac -help` for the full set of options. Official distributions of Mirth Connect currently target Java 8.
 
 ## Creating the JAR file
 

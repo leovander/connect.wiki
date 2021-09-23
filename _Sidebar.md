@@ -4,6 +4,7 @@
 * [Java Licensing](Java-Licensing---Frequently-Asked-Questions)
 * [How to Contribute to the Wiki](How-to-Contribute-to-the-Wiki)
 * [Release Notes](Release-Notes)
+  * [3.12.0 - What's New](3.12.0---What's-New)
   * [3.11.0 - What's New](3.11.0---What's-New)
   * [3.10.0 - What's New](3.10.0---What's-New)
     * [3.10.1 - What's New](3.10.1---What's-New)

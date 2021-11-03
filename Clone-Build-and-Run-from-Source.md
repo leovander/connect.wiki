@@ -1,9 +1,8 @@
+This document describes how to build and run Mirth Connect from its source.
 
-This document describes how to build and run NextGen Connect from its source.
+## Getting and Loading the Mirth Connect Source
 
-## Getting and Loading the Connect Source
-
-Clone the NextGen Connect GitHub repository:
+Clone the Mirth Connect GitHub repository:
 
 `git clone https://github.com/nextgenhealthcare/connect.git`
 
@@ -13,7 +12,7 @@ Create a local branch from development for your changes (SourceTree application 
 
 ![Create Local Branch](dev/clone-build-run-source/dev-create-local-branch.png "Create Local Branch")
 
-### Import the Connect projects into Eclipse
+### Import the Mirth Connect projects into Eclipse
 
 Download and install Eclipse.
 
@@ -38,11 +37,11 @@ Select the main projects:
 
 Click "Finish"
 
-You now have Connect's source code loaded into Eclipse.
+You now have Mirth Connect's source code loaded into Eclipse.
 
-## Building Connect
+## Building Mirth Connect
 
-Connect uses Apache Ant for its build. In the Eclipse Menu show the Ant view:
+Mirth Connect uses Apache Ant for its build. In the Eclipse Menu show the Ant view:
 
 * Window > Show View > Ant
 
@@ -58,7 +57,7 @@ The build file `mirth-build.xml` will build:
 * Server
 * WebAdmin
 
-Load the Connect build file:
+Load the Mirth Connect build file:
 
 * Drag `Server/mirth-build.xml` into the Ant view.
 
@@ -74,7 +73,7 @@ Click Apply
 
 > Note: If you need to build with another Java version (for example OpenJDK9), at the moment, you will need to edit the `build.xml` file and follow the instructions in the comments surrounded by "\<!-- Uncomment the following and ... -->". There are several places in the `build.xml` file where this needs to be performed.
 
-Start a build of NextGen Connect:
+Start a build of Mirth Connect:
 
 * Double click "build [default]"
 
@@ -86,31 +85,31 @@ Once you see the glorious words "BUILD SUCCESSFUL" your build is complete.
 
 You may need to refresh the projects in the Package Explorer to get it to recognize the build changes and remove any errors it sees.
 
-## Running Connect from IDE
+## Running Mirth Connect from IDE
 
-### Starting Connect Server
+### Starting Mirth Connect Server
 
-The Connect project includes run configurations so the first thing to do is load Connect's Run Configurations:
+The Mirth Connect project includes run configurations so the first thing to do is load Mirth Connect's Run Configurations:
 
 * Eclipse menu > Run > Run Configurations...
 
 ![Run Configurations](dev/clone-build-run-source/dev-run-configurations.png "Run Configurations")
 
-Expand the Java Application section and you will see several Connect configurations:
+Expand the Java Application section and you will see several Mirth Connect configurations:
 
 ![Run Configurations Server](dev/clone-build-run-source/dev-run-configurations-server.png "Run Configurations Server")
 
 * Start with "Mirth Connect Server"
 
-Here you can change the configuration like Java arguments and what JRE to use. Connect should just work with Java 1.8. However, if you need to use a different Java version (ex: OpenJDK9) then you will need to provide extra VM arguments. The list of arguments is located in the file `mcservice-java9+.vmoptions`:
+Here you can change the configuration like Java arguments and what JRE to use. Mirth Connect should just work with Java 1.8. However, if you need to use a different Java version (ex: OpenJDK9) then you will need to provide extra VM arguments. The list of arguments is located in the file `mcservice-java9+.vmoptions`:
 
 * `server/docs/mcservice-java9+.vmoptions`
 
 Click "Run"
 
-The first time the Server project runs it will create an appdata directory when Connect Server doesn't see one.
+The first time the Server project runs it will create an appdata directory when Mirth Connect Server doesn't see one.
 
-You should see the following if it was able to successfully start Connect Server:
+You should see the following if it was able to successfully start Mirth Connect Server:
 
 ```bash
 ERROR 2020-04-29 16:27:29,327 [main] com.mirth.connect.server.extprops.ExtensionStatuses: Unable to find appdata directory: appdata
@@ -120,7 +119,7 @@ INFO  2020-04-29 16:27:48,478 [Main Server Thread] com.mirth.connect.server.Mirt
 INFO  2020-04-29 16:27:48,480 [Main Server Thread] com.mirth.connect.server.Mirth: Web server running at http://192.168.1.31:8080/ and https://192.168.1.31:8443/
 ```
 
-### Starting Connect Client
+### Starting Mirth Connect Client
 
 Again, go to Run Configurations and this time select Mirth Connect Client.
 
@@ -128,11 +127,11 @@ Again, go to Run Configurations and this time select Mirth Connect Client.
 
 Configure it as necessary then click "Run".
 
-If all goes well, you should see the Connect Administrator.
+If all goes well, you should see the Mirth Connect Administrator.
 
 ![Client Run Success](dev/clone-build-run-source/dev-client-run-success.png "Client Run Success")
 
-> Note, IDE builds of Connect are self-signed. This means the Connect Administrator Launcher will not be able to validate the chain of trust and, thus, will not launch the client without you taking extra measures like 1) signing your Connect Jars with a trusted certificate (recommended) or 2) if you are just testing for development, forcing the Connect Administrator Launcher to allow Jars signed with a self-signed certificate (the `-k` option).
+> Note, IDE builds of Mirth Connect are self-signed. This means the Mirth Connect Administrator Launcher will not be able to validate the chain of trust and, thus, will not launch the client without you taking extra measures like 1) signing your Mirth Connect Jars with a trusted certificate (recommended) or 2) if you are just testing for development, forcing the Mirth Connect Administrator Launcher to allow Jars signed with a self-signed certificate (the `-k` option).
 
 ## Contribute Your Changes
 

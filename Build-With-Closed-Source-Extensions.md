@@ -1,18 +1,18 @@
-This document will walk you through importing and using a closed source Connect extension in Eclipse.
+This document will walk you through importing and using a closed source Mirth Connect extension in Eclipse.
 
 ## Pre-requisites
 
-You have cloned the latest release of Connect and have it successfully building in Eclipse. For this example we'll be using Connect 3.11.0. See [Clone, Build, and Run from Source](Clone-Build-and-Run-from-Source).
+You have cloned the latest release of Mirth Connect and have it successfully building in Eclipse. For this example we'll be using Mirth Connect 3.11.0. See [Clone, Build, and Run from Source](Clone-Build-and-Run-from-Source).
 
-You have one of the NextGen closed source extensions for Connect matching the version number of Connect. For this example we'll be using the FHIR extension for 3.11.0.
+You have one of the NextGen closed source extensions for Mirth Connect matching the version number of Mirth Connect. For this example we'll be using the FHIR extension for 3.11.0.
 
 ## Setup
 
-Extract the plugin to Connect server's `build/extensions` folder (for example: `connect/server/build/extensions/fhir`).
+Extract the plugin to Mirth Connect server's `build/extensions` folder (for example: `connect/server/build/extensions/fhir`).
 
 ![Extract Extension](dev/build-with-closed-source-ext/dev-closed-src-extract-extension.png "Extract Extension")
 
-Refresh the Connect Server project. You should see some additions to the build folder.
+Refresh the Mirth Connect Server project. You should see some additions to the build folder.
 
 ![Copy Extension Files](dev/build-with-closed-source-ext/dev-closed-src-copy-files.png "Copy Extension Files")
 
@@ -44,11 +44,11 @@ You could also edit the `Server/.classpath` directly.
 
 ## Test the Environment
 
-Start Connect Server.
+Start Mirth Connect Server.
 
-![Start Connect Server](dev/build-with-closed-source-ext/dev-closed-src-start-connect-server.png "Start Connect Server")
+![Start Mirth Connect Server](dev/build-with-closed-source-ext/dev-closed-src-start-connect-server.png "Start Connect Server")
 
-Start Connect Client then create and deploy a FHIR Listener channel.
+Start Mirth Connect Client then create and deploy a FHIR Listener channel.
 
 ![Create FHIR Listener](dev/build-with-closed-source-ext/dev-closed-src-create-fhir-listener.png "Create FHIR Listener")
 

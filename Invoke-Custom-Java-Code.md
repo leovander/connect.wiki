@@ -1,10 +1,12 @@
 This guide will show you how to create a custom Java class, compile/package it into a JAR, include it in Mirth Connect, and invoke it in JavaScript. Your custom code can be invoked from any JavaScript context, including the global/channel scripts, filters/transformers, and JavaScript connectors.
 
 ## Pre-requisites
+
 * A working development environment, including the JDK (Java Development Kit). Generally you should use the same version of Java that your Mirth Connect server is using.
 * You can look here to see how to set up Eclipse to checkout and develop Mirth Connect, but it's an optional step. For this example we'll just use a single .java file and a command-line terminal.
 
 ## Creating the Java Code
+
 First create the class(es) you want to invoke from Mirth Connect. You may import internal Mirth Connect packages if you need to extend some class or implement some interface (see here for an example of extending AcceptMessage for a custom Web Service Listener), but you certainly don't need to. This example will just use a simple POJO called `JarTest.java`:
 
 ```java
@@ -24,7 +26,7 @@ Note that it must have the package name declared. You can implement your code in
 
 Now you need to convert your source code into compiled class files, which will be included in the JAR. In a command-line terminal, navigate to the top-level folder that contains your src and classes folders. Then do this:
 
-```
+```console
 javac -d classes -source 8 -target 8 src/com/example/*
 ```
 
@@ -34,7 +36,7 @@ If you need to include other libraries in the classpath, use the -cp option. Typ
 
 Now you should have `JarTest.class` in the `classes/com/example` folder, so the next step is to archive it into a JAR file. In the same top-level directory as before, do this:
 
-```
+```console
 jar -cf JarTest.jar -C classes com
 ```
 
@@ -61,7 +63,7 @@ At first this channel won't yet work; we need to include the JAR that we just cr
 
 Now that you've included the JAR, send a message through the channel. You should see something like this in the server log:
 
-```
+```console
 [2015-05-12 10:45:54,666]  INFO  (js-connector:?): Hello, World!
 ```
 

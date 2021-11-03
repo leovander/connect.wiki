@@ -1,4 +1,3 @@
-
 * [3.12.0](/nextgenhealthcare/connect/wiki/3.12.0---What's-New)
 * [3.11.0](/nextgenhealthcare/connect/wiki/3.11.0---What's-New)
 * [3.10.0](/nextgenhealthcare/connect/wiki/3.10.0---What's-New)

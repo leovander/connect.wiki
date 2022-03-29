@@ -50,7 +50,7 @@
   * [3.1.0](3.1.0---Upgrade-Guide)
   * [3.0.2](3.0.2---Upgrade-Guide)
   * [3.0.0](3.0.0---Upgrade-Guide)
-* [User Guide](User-Guide)
+* [User Guide](http://downloads.mirthcorp.com/connect-user-guide/latest/mirth-connect-user-guide.pdf)
 * [Commercial Extensions](Commercial-Extensions)
   * [Advanced Clustering](Advanced-Clustering)
 * [Examples and Tutorials](Examples-and-Tutorials)

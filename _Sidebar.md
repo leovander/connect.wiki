@@ -5,6 +5,7 @@
 * [How to Contribute to the Wiki](How-to-Contribute-to-the-Wiki)
 * [Release Notes](Release-Notes)
   * [4.0.0 - What's New](4.0.0---What's-New)
+    * [4.0.1 - What's New](4.0.1---What's-New)
   * [3.12.0 - What's New](3.12.0---What's-New)
   * [3.11.0 - What's New](3.11.0---What's-New)
   * [3.10.0 - What's New](3.10.0---What's-New)

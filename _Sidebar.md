@@ -38,6 +38,7 @@
     * [3.0.2 - What's New](3.0.2---What's-New)
     * [3.0.1 - What's New](3.0.1---What's-New)
 * [Upgrading](Upgrading)
+  * [4.1.0](4.1.0---Upgrade-Guide.md)
   * [4.0.0](4.0.0---Upgrade-Guide)
   * [3.12.0](3.12.0---Upgrade-Guide)
   * [3.11.0](3.11.0---Upgrade-Guide)

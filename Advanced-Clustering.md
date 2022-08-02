@@ -32,4 +32,4 @@ From the Mirth Connect dashboard, the Advanced Clustering plugin allows you to:
 
 ## More Information
 
-The Advanced Clustering plugin is available in the Gold subscription level. Contact [ngconnect-sales@nextgen.com](mailto:ngconnect-sales@nextgen.com) for more information.
+Contact [mirthconnectsales@nextgen.com](mailto:mirthconnectsales@nextgen.com) for more information.

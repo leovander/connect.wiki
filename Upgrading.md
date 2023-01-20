@@ -33,6 +33,7 @@ Changes to some custom configuration files may need to be manually copied over a
 
 If you are upgrading to one of the versions listed below, please click to see version-specific upgrade instructions. If you are upgrading through multiple versions, be sure to review all version upgrade instructions that you are upgrading through:
 
+* [4.3.0](/nextgenhealthcare/connect/wiki/4.3.0---Upgrade-Guide)
 * [4.2.0](/nextgenhealthcare/connect/wiki/4.2.0---Upgrade-Guide)
 * [4.1.0](/nextgenhealthcare/connect/wiki/4.1.0---Upgrade-Guide)
 * [4.0.0](/nextgenhealthcare/connect/wiki/4.0.0---Upgrade-Guide)

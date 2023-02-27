@@ -29,7 +29,7 @@ Changes to some custom configuration files may need to be manually copied over a
 1. **Start/Restart the server**
 1. **Custom extensions:** Install new versions of any custom extensions
 
-## Version specific upgrade instructions
+## Version-specific upgrade instructions
 
 If you are upgrading to one of the versions listed below, please click to see version-specific upgrade instructions. If you are upgrading through multiple versions, be sure to review all version upgrade instructions that you are upgrading through:
 

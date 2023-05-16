@@ -2,7 +2,10 @@
 
 Before upgrading, we highly recommend that you backup your Mirth Connect Administrator Launcher Connection settings.
 
-1. **Backup Connection settings:** Before proceeding, it's important that you backup your existing Connection settings. This can be done by navigating to the root directory of the Mirth Connect Administrator Launcher, under `/data`, create a backup of the `connections.json` file.
+1. **Backup Connection settings:** Before proceeding, it's important that you backup your existing Connection settings. This can be done in the following ways:
+    * **MacOS:** Under `Applications`, right click on `Mirth Connect Administrator Launcher`, click `Show Package Contents`, navigate to `Contents/java/app/data`, create a backup of the `connections.json` file.
+    * **Unix/Linux:** Navigate to the root directory of the `mirth-administrator-launcher`, under `/data`, create a backup of the `connections.json` file.
+    * **Windows:** Navigate to the root directory of the `Mirth Connect Administrator Launcher`, under `/data`, create a backup of the `connections.json` file.
 
 ## Upgrading
 

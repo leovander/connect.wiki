@@ -6,6 +6,7 @@
 * [Administrator Launcher (MCAL)](Administrator-Launcher-MCAL)
   * [Release Notes (MCAL)](Release-Notes-MCAL)
     * [1.4.0 - What's New in MCAL](1.4.0---What's-New-in-MCAL)
+      * [1.4.1 - What's New in MCAL](1.4.1---What's-New-in-MCAL.md)
   * [Upgrading (MCAL)](Upgrading-MCAL)
     * [1.4.0](1.4.0---Upgrade-Guide-MCAL)
 * [Mirth Connect](Mirth-Connect)

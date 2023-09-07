@@ -11,6 +11,7 @@
     * [1.4.0](1.4.0---Upgrade-Guide-MCAL)
 * [Mirth Connect](Mirth-Connect)
   * [Release Notes](Release-Notes)
+    * [4.5.0 - What's New](4.5.0---What's-New)
     * [4.4.0 - What's New](4.4.0---What's-New)
     * [4.3.0 - What's New](4.3.0---What's-New)
     * [4.2.0 - What's New](4.2.0---What's-New)

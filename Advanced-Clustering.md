@@ -28,8 +28,8 @@ From the Mirth Connect dashboard, the Advanced Clustering plugin allows you to:
 
 * **It does not provide load balancing or manage a load balancer.** You will need to configure a load balancer separately, whether in a cloud environment or on-prem deployment.
 * It does not eliminate the database as a single-point-of-failure (or as a performance bottleneck). It is recommended that you supply a shared database that is also highly available.
-* It does not (yet) support no-downtime version upgrades using [blue-green deployment](https://en.wikipedia.org/wiki/Blue-green_deployment). If this is a requirement, please let us know at [ngconnect-sales@nextgen.com](mailto:ngconnect-sales@nextgen.com) to help get this prioritized for addition in a future version :)
+* It does not (yet) support no-downtime version upgrades using [blue-green deployment](https://en.wikipedia.org/wiki/Blue-green_deployment). If this is a requirement, please let us know at [mirthconnectsales@nextgen.com](mailto:mirthconnectsales@nextgen.com) to help get this prioritized for addition in a future version :)
 
 ## More Information
 
-The Advanced Clustering plugin is available in the Gold subscription level. Contact [ngconnect-sales@nextgen.com](mailto:ngconnect-sales@nextgen.com) for more information.
+Contact [mirthconnectsales@nextgen.com](mailto:mirthconnectsales@nextgen.com) for more information.

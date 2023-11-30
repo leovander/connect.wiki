@@ -52,6 +52,7 @@
       * [3.0.2 - What's New](3.0.2---What's-New)
       * [3.0.1 - What's New](3.0.1---What's-New)
   * [Upgrading](Upgrading)
+    * [4.5.0](4.5.0---Upgrade-Guide)
     * [4.4.2](4.4.2---Upgrade-Guide)
     * [4.4.1](4.4.1---Upgrade-Guide)
     * [4.4.0](4.4.0---Upgrade-Guide)

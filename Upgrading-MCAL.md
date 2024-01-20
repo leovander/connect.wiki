@@ -20,4 +20,5 @@ Before upgrading, we highly recommend that you backup your Mirth Connect Adminis
 
 If you are upgrading to one of the versions listed below, please click to see version-specific upgrade instructions. If you are upgrading through multiple versions, be sure to review all version upgrade instructions that you are upgrading through:
 
+* [1.4.1](/nextgenhealthcare/connect/wiki/1.4.1---Upgrade-Guide-MCAL)
 * [1.4.0](/nextgenhealthcare/connect/wiki/1.4.0---Upgrade-Guide-MCAL)

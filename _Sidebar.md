@@ -8,6 +8,7 @@
     * [1.4.0 - What's New in MCAL](1.4.0---What's-New-in-MCAL)
       * [1.4.1 - What's New in MCAL](1.4.1---What's-New-in-MCAL)
   * [Upgrading (MCAL)](Upgrading-MCAL)
+    * [1.4.1](1.4.1---Upgrade-Guide-MCAL)
     * [1.4.0](1.4.0---Upgrade-Guide-MCAL)
 * [Mirth Connect](Mirth-Connect)
   * [Release Notes](Release-Notes)

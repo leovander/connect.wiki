@@ -47,3 +47,5 @@ You may also want to consider running Mirth Connect using the official [Mirth Co
 ### What versions of Java can I use to run Mirth Connect?
 
 As of version 3.7 of Mirth Connect, Java 8 and above are supported.
+
+**NOTICE:** Starting in Mirth Connect version 4.7.0, we’ll be switching our minimum supported Java version from Java 8 to Java 11.

@@ -1,16 +1,16 @@
-In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technetwork/java/javase/overview/oracle-jdk-faqs.html) for official Oracle Java releases. You must now purchase a license in order to receive updates to the commercial version of Oracle Java. In response to this change, we officially added support for OpenJDK in Mirth Connect. OpenJDK receives free updates from Oracle for a period of 6 months following each release. While the [Oracle OpenJDK distribution](https://openjdk.java.net/) is recommended for use with Mirth Connect, we strive to support third-party OpenJDK distributions as well such as [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). Third party distributions may receive extended security and stability updates from their respective communities (longer than Oracle's 6 months), but these are not guaranteed.
+In 2019, Oracle significantly [changed licensing](https://www.oracle.com/technetwork/java/javase/overview/oracle-jdk-faqs.html) for official Oracle Java releases. You must now purchase a license in order to receive updates to the commercial version of Oracle Java. In response to this change, we officially added support for OpenJDK in Mirth Connect and the Mirth Appliance. OpenJDK receives free updates from Oracle for a period of 6 months following each release. While the [Oracle OpenJDK distribution](https://openjdk.java.net/) is recommended for use with Mirth Connect, we strive to support third-party OpenJDK distributions as well such as [AdoptOpenJDK](https://adoptopenjdk.net/), [Azul Zulu](https://www.azul.com/products/zulu-community/) and [Amazon Corretto](https://aws.amazon.com/corretto/). Third party distributions may receive extended security and stability updates from their respective communities (longer than Oracle's 6 months), but these are not guaranteed.
 
 ***
 
-### Does NextGen provide an Oracle Java license with a commercial subscription of Mirth Connect?
+### Does NextGen provide an Oracle Java license with a commercial subscription of Mirth Connect or the Mirth Appliance?
 
 **No.** If you wish to use Oracle's commercial distribution of Java, you will need to purchase a license with Oracle separately.
 
 ***
 
-### Do I need to purchase an Oracle Java license in order to use Mirth Connect?
+### Do I need to purchase an Oracle Java license in order to use Mirth Connect or the Mirth Appliance?
 
-**No.** Mirth Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
+**No.** The Mirth Appliance and Mirth Connect versions 3.7 and later now include support for OpenJDK, which does not require the purchase of an Oracle license.
 
 ***
 

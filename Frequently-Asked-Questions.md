@@ -1,4 +1,4 @@
-### What are the key components of the NextGen Connect architecture?
+### What are the key components of the Mirth(R) Connect architecture?
 
 Mirth Connect consists of the Mirth Connect Server, Mirth Connect Administrator, Mirth Connect Server Manager, and Mirth Connect Command Line Interface.
 

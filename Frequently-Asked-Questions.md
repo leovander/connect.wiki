@@ -1,4 +1,22 @@
-### What are the key components of the Mirth(R) Connect architecture?
+### Why is NextGen Healthcare no longer publishing GitHub updates for Mirth<sup>®</sup> Connect by NextGen Healthcare?
+
+On March 19, 2025, with the release of version 4.6, Mirth Connect transitioned from a dual license (open-source and commercial) to a single commercial and proprietary Mirth Connect licensing model.
+
+The results of that change included, but were not limited to:
+* Version 4.6 and all future releases are only available directly from NextGen Healthcare and authorized resellers.
+* Source code is no longer being made available for new releases.
+* All existing source code, release notes, upgrade guides, etc. will remain available on GitHub.
+* A new, entry level tier that includes the SSL Manager, Channel History, and Message Generator extensions and the new Mirth<sup>®</sup> Command Center that allows users to manage multiple servers and channels from one web-based location.<sup>1</sup> For those users who wish to continue with Mirth Connect, please reach out to [mirthconnectsales@nextgen.com](mailto:mirthconnectsales@nextgen.com) for more information.
+
+For additional details about this change and how to obtain official Mirth Connect products please refer to the following links and guides.
+
+[FAQs](https://ng.nextgen.com/l/488571/2025-03-11/5qzyy7/488571/1741717798g9pOqcca/Final_Client_FAQ_Mirth_Connect_License_Update_March2025.pdf)<br/>
+[Experience the benefits of Mirth<sup>®</sup> Connect by NextGen Healthcare](https://www.nextgen.com/solutions/interoperability/mirth-integration-engine)<br/>
+[Mirth Connect for Research](https://nextgen.com/solutions/interoperability/clinical-research)
+
+<sup>1</sup> The Mirth<sup>®</sup> Command Center is currently not available in the European Union (EU) or the United Kingdom (UK).
+
+### What are the key components of the Mirth Connect architecture?
 
 Mirth Connect consists of the Mirth Connect Server, Mirth Connect Administrator, Mirth Connect Server Manager, and Mirth Connect Command Line Interface.
 
